@@ -1,0 +1,42 @@
+{
+  "A": {
+    "name": "land-development",
+    "creator": "Josh Tavernier",
+    "page": "https://www.pexels.com/video/aerial-view-of-housing-development-in-uk-countryside-32418720/",
+    "remote": "https://videos.pexels.com/video-files/32418720/13828399_3840_2160_60fps.mp4",
+    "file": "assets/video/land-development.mp4",
+    "poster": "assets/img/land-development-film-poster.jpg"
+  },
+  "B": {
+    "name": "residential",
+    "creator": "Owen Mathias",
+    "page": "https://www.pexels.com/video/charming-aerial-view-of-suburban-british-homes-34953843/",
+    "remote": "https://videos.pexels.com/video-files/34953843/14806754_3840_2160_50fps.mp4",
+    "file": "assets/video/residential.mp4",
+    "poster": "assets/img/residential-film-poster.jpg"
+  },
+  "C": {
+    "name": "commercial",
+    "creator": "Sam Jae",
+    "page": "https://www.pexels.com/video/low-angle-footage-of-a-building-6138316/",
+    "remote": "https://videos.pexels.com/video-files/6138316/6138316-uhd_3840_2160_24fps.mp4",
+    "file": "assets/video/commercial.mp4",
+    "poster": "assets/img/commercial-film-poster.jpg"
+  },
+  "D": {
+    "name": "industrial",
+    "creator": "David Pickup",
+    "page": "https://www.pexels.com/video/industrial-estate-leeds-20321319/",
+    "remote": "https://videos.pexels.com/video-files/20321319/20321319-uhd_3840_2160_30fps.mp4",
+    "file": "assets/video/industrial.mp4",
+    "poster": "assets/img/industrial-film-poster.jpg"
+  },
+  "F": {
+    "name": "open-land",
+    "creator": "Declan Conor",
+    "page": "https://www.pexels.com/video/drone-flying-over-an-open-field-14313774/",
+    "remote": "https://videos.pexels.com/video-files/14313774/14313774-uhd_3840_2160_60fps.mp4",
+    "file": "assets/video/open-land.mp4",
+    "poster": "assets/img/open-land-film-poster.jpg"
+  }
+}
