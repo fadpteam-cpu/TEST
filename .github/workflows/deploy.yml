@@ -1,0 +1,41 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Stage public website
+        run: |
+          mkdir -p _site
+          cp -a index.html 404.html favicon.ico favicon.png favicon.svg site.webmanifest robots.txt sitemap.xml sitemap.txt _headers .nojekyll .well-known _site/
+          if [ -f CNAME ]; then cp CNAME _site/; fi
+          cp -a about affiliates assets blog careers contact css faqs fees journey js land-development locations privacy projects quote sectors services terms _site/
+          find _site -type f \( -name '*.md' -o -name '*.py' -o -name 'approved-films.json' \) -delete
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
